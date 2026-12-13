@@ -1,0 +1,19 @@
+{
+  "_说明": "folder 是截图文件夹，output 不含路径时生成在该文件夹内。改完保存，重新启动监控生效。",
+  "folder": "shots",
+  "output": "连续截图.pptx",
+  "sort": "mtime",
+  "fit": "contain",
+  "padding": 0.22,
+  "caption": true,
+  "title": "",
+  "background": "FFFFFF",
+  "slide_size": "16:9",
+  "interval": 0,
+  "debounce": 2.0,
+  "rescan": 6.0,
+  "max_width": 0,
+  "open_after_build": false,
+  "exclude": ["~$*", ".*", "*.tmp", "~*"],
+  "font": "Microsoft YaHei"
+}

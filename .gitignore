@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+__pycache__/
+shots/
+demo/shots/
+demo/out/
+*.pptx
+*.log
+.shot2ppt.pid
+*.zip
